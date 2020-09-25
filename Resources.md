@@ -14,11 +14,14 @@
 
 - https://en.wikipedia.org/wiki/Address_munging#Alternatives
 - https://arc-spec.org
-- https://begriffs.com/posts/2018-09-18-dmarc-mailing-list.html
 - https://tools.ietf.org/html/rfc2919 `List-ID` header
 - https://tools.ietf.org/html/rfc2369 `List-*` headers
 - https://tools.ietf.org/html/rfc5064 `Archived-At` header
 - https://en.wikipedia.org/wiki/X-No-Archive
+
+#### DMARC
+- https://dmarc.org/wiki/FAQ#I_operate_a_mailing_list_and_I_want_to_interoperate_with_DMARC.2C_what_should_I_do.3F
+- https://begriffs.com/posts/2018-09-18-dmarc-mailing-list.html
 
 ### User extensibility
 
