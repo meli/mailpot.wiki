@@ -2,6 +2,10 @@
 
 ## Resources
 
+### Server
+
+- run ssh-key in https://github.com/google/nsjail
+
 ### Digests
 - https://tools.ietf.org/html/rfc2046#section-5.1.5 `multipart/digest`
 
@@ -25,7 +29,7 @@
 
 ### User extensibility
 
-- https://wasmer.io/
+- rhai
 
 ### Modules
 - `mpot-workers` ? https://github.com/riker-rs/riker/
